@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Image Gallery</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="gallery-header">
+    <h1>Image Gallery</h1>
+    <div class="filter-buttons">
+      <button class="filter-btn active" data-filter="all">All (12)</button>
+      <button class="filter-btn" data-filter="nature">Nature</button>
+      <button class="filter-btn" data-filter="city">City</button>
+      <button class="filter-btn" data-filter="tech">Tech</button>
+    </div>
+  </header>
+
+  
+  <main class="gallery-grid" id="gallery">
+  
+    <div class="gallery-item" data-category="nature">
+      <img src="https://picsum.photos/seed/forest1/800/600" alt="Misty Green Forest" />
+      <div class="overlay"><span>View</span></div>
+    </div>
+
+    <div class="gallery-item" data-category="nature">
+      <img src="https://picsum.photos/seed/mountain2/800/600" alt="Snowy Mountain Peaks" />
+      <div class="overlay"><span>View</span></div>
+    </div>
+
+    <div class="gallery-item" data-category="nature">
+      <img src="https://picsum.photos/seed/waterfall3/800/600" alt="Scenic Waterfall" />
+      <div class="overlay"><span>View</span></div>
+    </div>
+
+    <div class="gallery-item" data-category="nature">
+      <img src="https://picsum.photos/seed/sunset4/800/600" alt="Golden Ocean Sunset" />
+      <div class="overlay"><span>View</span></div>
+    </div>
+
+  
+    <div class="gallery-item" data-category="city">
+      <img src="https://picsum.photos/seed/skyline5/800/600" alt="Modern City Skyline" />
+      <div class="overlay"><span>View</span></div>
+    </div>
+
+    <div class="gallery-item" data-category="city">
+      <img src="https://picsum.photos/seed/street6/800/600" alt="Evening City Street" />
+      <div class="overlay"><span>View</span></div>
+    </div>
+
+    <div class="gallery-item" data-category="city">
+      <img src="https://picsum.photos/seed/bridge7/800/600" alt="Illuminated City Bridge" />
+      <div class="overlay"><span>View</span></div>
+    </div>
+
+    <div class="gallery-item" data-category="city">
+      <img src="https://picsum.photos/seed/building8/800/600" alt="Urban Architecture" />
+      <div class="overlay"><span>View</span></div>
+    </div>
+
+
+    <div class="gallery-item" data-category="tech">
+      <img src="https://picsum.photos/seed/workspace9/800/600" alt="Minimalist Tech Workspace" />
+      <div class="overlay"><span>View</span></div>
+    </div>
+
+    <div class="gallery-item" data-category="tech">
+      <img src="https://picsum.photos/seed/circuit10/800/600" alt="Close-up Hardware Setup" />
+      <div class="overlay"><span>View</span></div>
+    </div>
+
+    <div class="gallery-item" data-category="tech">
+      <img src="https://picsum.photos/seed/coding11/800/600" alt="Developer Laptop Screen" />
+      <div class="overlay"><span>View</span></div>
+    </div>
+
+    <div class="gallery-item" data-category="tech">
+      <img src="https://picsum.photos/seed/gadget12/800/600" alt="Modern Desk Gadgets" />
+      <div class="overlay"><span>View</span></div>
+    </div>
+  </main>
+
+
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox-close" id="closeBtn" aria-label="Close lightbox">&times;</button>
+
+    <button class="lightbox-nav prev" id="prevBtn" aria-label="Previous image">&#10094;</button>
+
+    <div class="lightbox-content">
+      <img id="lightboxImg" src="" alt="" />
+      <div class="lightbox-info">
+        <p id="lightboxCaption"></p>
+        <span id="lightboxCounter"></span>
+      </div>
+    </div>
+
+    <button class="lightbox-nav next" id="nextBtn" aria-label="Next image">&#10095;</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
